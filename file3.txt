@@ -1,6 +1,6 @@
 my name is deepak
-<<<<<<< HEAD
-=======
+ HEAD
+
 i have strong interset in programing 
 hello from bug fix 
->>>>>>> bug-fix
+ bug-fix
